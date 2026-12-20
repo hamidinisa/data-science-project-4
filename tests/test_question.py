@@ -26,7 +26,7 @@ from data.question import connect_db  # VIEW testleri için
 # Kaizu ID'n — Profile → Settings → User ID
 # Skorunun Kaizu'ya gitmesi için 0 yerine kendi ID'ni yaz.
 # ─────────────────────────────────────────────
-USER_ID = 0  # ← BURAYI DEĞİŞTİR
+USER_ID = 1013 # ← BURAYI DEĞİŞTİR
 
 
 # ─────────────────────────────────────────────
